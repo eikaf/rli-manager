@@ -235,9 +235,9 @@ $v = function($key, $default = '') use ($dettagli, $evento) {
         <h4>Modifiche soggetti (opzionale)</h4>
         <p style="color:#718096; font-size:0.9em; margin-bottom: 15px;">Seleziona TUTTI i soggetti che devono rimanere o entrare nel contratto. Chi non è spuntato verrà rimosso.</p>
 
-        <div style="background: #f0f9ff; padding: 20px; border-radius: 8px; margin-bottom: 20px; border-left: 4px solid #4299e1;">
+        <div class="callout-info">
             <h4 style="margin-top: 0; color: #2b6cb0; margin-bottom: 15px;">👥 Soggetti del Contratto (Locatori)</h4>
-            <div style="max-height: 250px; overflow-y: auto; background: #fff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px;">
+            <div class="check-list-light" style="max-height: 250px; overflow-y: auto; padding: 10px;">
                 <?php
                 $stmtAllL = $pdo->query("SELECT id, cognome, nome, codice_fiscale FROM soggetti ORDER BY cognome, nome");
                 $tuttiL = $stmtAllL->fetchAll();
@@ -266,7 +266,7 @@ $v = function($key, $default = '') use ($dettagli, $evento) {
 
         <div style="background: #f0fff4; padding: 20px; border-radius: 8px; margin-bottom: 20px; border-left: 4px solid #48bb78;">
             <h4 style="margin-top: 0; color: #22543d; margin-bottom: 15px;">👥 Soggetti del Contratto (Conduttori)</h4>
-            <div style="max-height: 250px; overflow-y: auto; background: #fff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px;">
+            <div class="check-list-light" style="max-height: 250px; overflow-y: auto; padding: 10px;">
                 <?php
                 $stmtAllC = $pdo->query("SELECT id, cognome, nome, codice_fiscale FROM soggetti ORDER BY cognome, nome");
                 $tuttiC = $stmtAllC->fetchAll();
@@ -300,7 +300,7 @@ $v = function($key, $default = '') use ($dettagli, $evento) {
         <p style="font-size:0.8em; color:#718096; margin:-10px 0 10px 0;">
             Se non carichi un nuovo file, verrà mantenuto l'allegato esistente.
         </p>
-        <div style="display:flex; align-items:center; gap:8px; background:#fff; padding:8px 12px; border-radius:6px; border:1px dashed #4299e1;">
+        <div class="checkbox-row-light" style="display:flex; align-items:center; gap:8px; padding:8px 12px;">
             <input type="checkbox" name="converti_pdfa_auto" value="1" checked style="width:auto; margin:0;">
             <label style="font-weight:600; color:#2c5282; cursor:pointer; margin:0;">🔄 Converti automaticamente in PDF/A se necessario</label>
         </div>

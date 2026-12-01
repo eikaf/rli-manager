@@ -809,3 +809,128 @@ html[data-theme="dark"] .table-head-light,
 body[data-theme="dark"] .table-head-light {
     background: #0f172a !important;
 }
+
+/* ===== Timeline eventi (contract.php) ===== */
+html[data-theme="dark"] .event,
+body[data-theme="dark"] .event {
+    background: #0f172a !important;
+    border-top: 1px solid #334155 !important;
+    border-right: 1px solid #334155 !important;
+    border-bottom: 1px solid #334155 !important;
+}
+html[data-theme="dark"] .timeline::before,
+body[data-theme="dark"] .timeline::before { background: #334155 !important; }
+html[data-theme="dark"] .event::before,
+body[data-theme="dark"] .event::before { border-color: #1e293b !important; }
+html[data-theme="dark"] .event-title,
+body[data-theme="dark"] .event-title { color: #f1f5f9 !important; }
+html[data-theme="dark"] .event-date,
+body[data-theme="dark"] .event-date { color: #94a3b8 !important; }
+html[data-theme="dark"] .event-details,
+body[data-theme="dark"] .event-details { color: #cbd5e1 !important; }
+html[data-theme="dark"] .event-locked,
+body[data-theme="dark"] .event-locked { color: #94a3b8 !important; }
+html[data-theme="dark"] .event-note,
+body[data-theme="dark"] .event-note { color: #94a3b8 !important; }
+html[data-theme="dark"] .event-tax,
+body[data-theme="dark"] .event-tax { color: #cbd5e1 !important; }
+
+/* ===== Tabelle e bordi (pagine secondarie) ===== */
+html[data-theme="dark"] th,
+body[data-theme="dark"] th,
+html[data-theme="dark"] td,
+body[data-theme="dark"] td { border-bottom-color: #334155 !important; }
+html[data-theme="dark"] th,
+body[data-theme="dark"] th { color: #94a3b8 !important; background: #0f172a !important; }
+html[data-theme="dark"] .check-list,
+body[data-theme="dark"] .check-list { border-color: #334155 !important; background: #0f172a !important; }
+
+/* ===== Alert / box di stato (pagine secondarie) ===== */
+html[data-theme="dark"] .alert-success,
+body[data-theme="dark"] .alert-success { background: rgba(16, 185, 129, 0.15) !important; color: #86efac !important; }
+html[data-theme="dark"] .alert-error,
+body[data-theme="dark"] .alert-error { background: rgba(239, 68, 68, 0.15) !important; color: #fca5a5 !important; }
+html[data-theme="dark"] .ok-box,
+body[data-theme="dark"] .ok-box { background: rgba(16, 185, 129, 0.12) !important; border-left-color: #48bb78 !important; color: #e2e8f0 !important; }
+html[data-theme="dark"] .event-box,
+body[data-theme="dark"] .event-box { background: rgba(237, 137, 54, 0.12) !important; border-left-color: #ed8936 !important; color: #e2e8f0 !important; }
+
+/* ===== Notifiche (notifiche.php) ===== */
+html[data-theme="dark"] .notif,
+body[data-theme="dark"] .notif { background: #1e293b !important; border-left-color: #334155 !important; color: #e2e8f0 !important; }
+html[data-theme="dark"] .notif.unread,
+body[data-theme="dark"] .notif.unread { background: rgba(59, 130, 246, 0.12) !important; border-left-color: #4299e1 !important; }
+html[data-theme="dark"] .empty,
+body[data-theme="dark"] .empty { color: #94a3b8 !important; }
+
+/* ===== Comunicazioni (comunicazioni.php) ===== */
+html[data-theme="dark"] .comunicazione-item,
+body[data-theme="dark"] .comunicazione-item { border-bottom-color: #334155 !important; }
+html[data-theme="dark"] .com-data,
+body[data-theme="dark"] .com-data { color: #94a3b8 !important; }
+html[data-theme="dark"] .com-meta,
+body[data-theme="dark"] .com-meta { color: #94a3b8 !important; }
+html[data-theme="dark"] .badge-contratto,
+body[data-theme="dark"] .badge-contratto { background: rgba(16, 185, 129, 0.15) !important; color: #86efac !important; }
+
+/* ===== Import RLI (rli_import.php) ===== */
+html[data-theme="dark"] input[type="file"],
+body[data-theme="dark"] input[type="file"] { background: #0f172a !important; border-color: #334155 !important; color: #e2e8f0 !important; }
+html[data-theme="dark"] input[type="file"]:hover,
+body[data-theme="dark"] input[type="file"]:hover { background: rgba(59, 130, 246, 0.12) !important; border-color: #4299e1 !important; }
+html[data-theme="dark"] .file-block,
+body[data-theme="dark"] .file-block { background: #1e293b !important; border-color: #334155 !important; color: #e2e8f0 !important; }
+html[data-theme="dark"] .file-block.skip,
+body[data-theme="dark"] .file-block.skip { background: rgba(239, 68, 68, 0.12) !important; border-color: #f56565 !important; }
+html[data-theme="dark"] .file-block.ok,
+body[data-theme="dark"] .file-block.ok { background: rgba(16, 185, 129, 0.12) !important; border-color: #48bb78 !important; }
+html[data-theme="dark"] .file-block.event,
+body[data-theme="dark"] .file-block.event { background: rgba(237, 137, 54, 0.12) !important; border-color: #ed8936 !important; }
+
+/* ===== Badge di stato (contract.php / rli_import.php) ===== */
+html[data-theme="dark"] .badge-ATTIVO,
+body[data-theme="dark"] .badge-ATTIVO,
+html[data-theme="dark"] .badge-ok,
+body[data-theme="dark"] .badge-ok { background: rgba(16, 185, 129, 0.18) !important; color: #86efac !important; }
+html[data-theme="dark"] .badge-PROROGATO,
+body[data-theme="dark"] .badge-PROROGATO,
+html[data-theme="dark"] .badge-info,
+body[data-theme="dark"] .badge-info { background: rgba(59, 130, 246, 0.18) !important; color: #93c5fd !important; }
+html[data-theme="dark"] .badge-RISOLTO,
+body[data-theme="dark"] .badge-RISOLTO { background: #334155 !important; color: #cbd5e1 !important; }
+html[data-theme="dark"] .badge-SCADUTO,
+body[data-theme="dark"] .badge-SCADUTO,
+html[data-theme="dark"] .badge-err,
+body[data-theme="dark"] .badge-err { background: rgba(239, 68, 68, 0.18) !important; color: #fca5a5 !important; }
+html[data-theme="dark"] .badge-BOZZA,
+body[data-theme="dark"] .badge-BOZZA,
+html[data-theme="dark"] .badge-warn,
+body[data-theme="dark"] .badge-warn { background: rgba(234, 179, 8, 0.18) !important; color: #fde047 !important; }
+html[data-theme="dark"] .badge-event,
+body[data-theme="dark"] .badge-event { background: rgba(237, 137, 54, 0.18) !important; color: #fdba74 !important; }
+html[data-theme="dark"] .badge-L2,
+body[data-theme="dark"] .badge-L2 { background: rgba(16, 185, 129, 0.18) !important; color: #86efac !important; border-color: #48bb78 !important; }
+html[data-theme="dark"] .allegato-chip,
+body[data-theme="dark"] .allegato-chip { background: rgba(56, 178, 172, 0.18) !important; color: #81e6d9 !important; }
+html[data-theme="dark"] .field-value,
+body[data-theme="dark"] .field-value { color: #e2e8f0 !important; }
+
+/* ===== Pagine admin/secondarie (dati.php, profilo.php, import_csv.php, utenti.php) ===== */
+html[data-theme="dark"] .action-card,
+body[data-theme="dark"] .action-card { background: #1e293b !important; border-color: #334155 !important; color: #e2e8f0 !important; }
+html[data-theme="dark"] .action-card:hover,
+body[data-theme="dark"] .action-card:hover { background: #0f172a !important; border-color: #4299e1 !important; }
+html[data-theme="dark"] .action-card h3,
+body[data-theme="dark"] .action-card h3 { color: #e2e8f0 !important; }
+html[data-theme="dark"] .stat-box,
+body[data-theme="dark"] .stat-box { background: #0f172a !important; color: #e2e8f0 !important; }
+html[data-theme="dark"] .stat-box .val,
+body[data-theme="dark"] .stat-box .val { color: #93c5fd !important; }
+html[data-theme="dark"] .alert-info,
+body[data-theme="dark"] .alert-info { background: rgba(59, 130, 246, 0.15) !important; color: #93c5fd !important; }
+html[data-theme="dark"] .info-row,
+body[data-theme="dark"] .info-row { border-bottom-color: #334155 !important; }
+html[data-theme="dark"] .info-row .val,
+body[data-theme="dark"] .info-row .val { color: #e2e8f0 !important; }
+html[data-theme="dark"] .badge-admin,
+body[data-theme="dark"] .badge-admin { background: rgba(234, 179, 8, 0.18) !important; color: #fde047 !important; }

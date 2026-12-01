@@ -588,7 +588,7 @@ function labelEventoPdf(string $tipo): string {
                                         </button>
                                     </form>
                                 <?php else: ?>
-                                    <span style="font-size:0.75em; color:#a0aec0; font-style:italic;"
+                                    <span class="event-locked" style="font-size:0.75em; font-style:italic;"
                                           title="L'evento di registrazione non è modificabile da qui. Usa 'Modifica contratto'.">
                                         🔒 Bloccato
                                     </span>
@@ -601,10 +601,10 @@ function labelEventoPdf(string $tipo): string {
                                 <p style="margin:5px 0;"><?= Security::h($det['descrizione']) ?></p>
                             <?php endif; ?>
                             <?php if (!empty($det['note'])): ?>
-                                <p style="margin:5px 0; font-style:italic; color:#718096;">Note: <?= Security::h($det['note']) ?></p>
+                                <p class="event-note" style="margin:5px 0; font-style:italic;">Note: <?= Security::h($det['note']) ?></p>
                             <?php endif; ?>
                             <?php if ((float)$e['imposta_registro'] + (float)$e['imposta_bollo'] + (float)$e['sanzione_registro'] + (float)$e['sanzione_bollo'] > 0): ?>
-                                <p style="margin:5px 0; font-size:0.9em; color:#4a5568;">
+                                <p class="event-tax" style="margin:5px 0; font-size:0.9em;">
                                     💰 Reg: €<?= number_format((float)$e['imposta_registro'], 2, ',', '') ?> ·
                                     Bollo: €<?= number_format((float)$e['imposta_bollo'], 2, ',', '') ?>
                                     <?php if ((float)$e['sanzione_registro'] > 0): ?>

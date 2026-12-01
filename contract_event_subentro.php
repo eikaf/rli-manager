@@ -209,7 +209,7 @@ $tipoLabel = rli_evento_label($tipo);
             </select>
 
             <label>Seleziona i Cessionari (chi entra) *</label>
-            <div style="max-height: 250px; overflow-y: auto; background: #f7fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px;">
+            <div class="box-muted" style="max-height: 250px; overflow-y: auto; padding: 10px;">
                 <?php
                 $stmtAllSogg = $pdo->query("SELECT id, cognome, nome, codice_fiscale FROM soggetti ORDER BY cognome, nome");
                 foreach ($stmtAllSogg->fetchAll() as $s) {
