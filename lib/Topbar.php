@@ -10,7 +10,7 @@ function topbar_link($href, $label, $currentPage) {
     return '<a href="' . url($href) . '" class="' . trim($isActive) . '">' . $label . '</a>';
 }
 ?>
-<link rel="stylesheet" href="<?= url('assets/theme.css') ?>?v=9">
+<link rel="stylesheet" href="<?= url('assets/theme.css') ?>?v=11">
 <script>
 (function () {
     var t = <?= json_encode(class_exists('Theme') ? Theme::current() : ($_SESSION['utente_tema'] ?? 'light')) ?>;

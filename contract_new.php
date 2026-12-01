@@ -1934,8 +1934,8 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 
 <script src="assets/cf_utils.js"></script>
-<script src="assets/soggetto_modal.js?v=10"></script>
-<script src="assets/immobile_modal.js?v=10"></script>
+<script src="assets/soggetto_modal.js?v=11"></script>
+<script src="assets/immobile_modal.js?v=11"></script>
 <script src="assets/uppercase.js"></script>
 <script src="assets/validation.js"></script>
 </body>

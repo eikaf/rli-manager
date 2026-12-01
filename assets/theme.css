@@ -625,3 +625,111 @@
     background: rgba(16, 185, 129, 0.12) !important;
     border-color: #48bb78 !important;
 }
+
+/* ===== Modali generici (contract.php: Condividi / Valida XML) ===== */
+[data-theme="dark"] .modal {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+}
+[data-theme="dark"] .modal h3 {
+    color: #93c5fd !important;
+}
+[data-theme="dark"] .modal-close {
+    color: #94a3b8 !important;
+}
+[data-theme="dark"] .modal-close:hover {
+    color: #f87171 !important;
+}
+[data-theme="dark"] .cond-row {
+    border-bottom-color: #334155 !important;
+}
+[data-theme="dark"] .cond-row:hover,
+[data-theme="dark"] .cond-row-active {
+    background: #0f172a !important;
+}
+[data-theme="dark"] .cond-row .user-name {
+    color: #e2e8f0 !important;
+}
+[data-theme="dark"] .cond-row .user-email {
+    color: #94a3b8 !important;
+}
+[data-theme="dark"] .cond-hr {
+    border-top-color: #334155 !important;
+}
+[data-theme="dark"] .valida-ok {
+    background: rgba(72, 187, 120, 0.15) !important;
+    color: #86efac !important;
+}
+[data-theme="dark"] .valida-err {
+    background: rgba(239, 68, 68, 0.15) !important;
+    color: #fca5a5 !important;
+}
+[data-theme="dark"] .valida-list {
+    background: #0f172a !important;
+    color: #e2e8f0 !important;
+}
+[data-theme="dark"] .valida-list-warn {
+    background: rgba(237, 137, 54, 0.12) !important;
+    color: #fdba74 !important;
+}
+
+/* ===== Dropdown di ricerca (immobili.php) ===== */
+[data-theme="dark"] .searchable .options-list {
+    background: #1e293b !important;
+    border-color: #334155 !important;
+}
+[data-theme="dark"] .searchable .options-list .group-header {
+    background: #0f172a !important;
+    color: #cbd5e1 !important;
+}
+
+/* ===== Modali JS (soggetto/immobile) — regole rafforzate html/body ===== */
+html[data-theme="dark"] .soggetto-modal,
+body[data-theme="dark"] .soggetto-modal,
+html[data-theme="dark"] .immobile-modal,
+body[data-theme="dark"] .immobile-modal {
+    background-color: #1e293b !important;
+    color: #e2e8f0 !important;
+}
+html[data-theme="dark"] .sm-header,
+body[data-theme="dark"] .sm-header,
+html[data-theme="dark"] .im-header,
+body[data-theme="dark"] .im-header {
+    border-bottom-color: #334155 !important;
+}
+html[data-theme="dark"] .sm-header h3,
+body[data-theme="dark"] .sm-header h3,
+html[data-theme="dark"] .im-header h3,
+body[data-theme="dark"] .im-header h3 {
+    color: #93c5fd !important;
+}
+html[data-theme="dark"] .sm-close,
+body[data-theme="dark"] .sm-close,
+html[data-theme="dark"] .im-close,
+body[data-theme="dark"] .im-close {
+    color: #94a3b8 !important;
+    background: none !important;
+}
+html[data-theme="dark"] .soggetto-modal label,
+body[data-theme="dark"] .soggetto-modal label,
+html[data-theme="dark"] .immobile-modal label,
+body[data-theme="dark"] .immobile-modal label {
+    color: #cbd5e1 !important;
+}
+html[data-theme="dark"] .sm-btn-gray,
+body[data-theme="dark"] .sm-btn-gray,
+html[data-theme="dark"] .im-btn-gray,
+body[data-theme="dark"] .im-btn-gray {
+    background-color: #334155 !important;
+    color: #f1f5f9 !important;
+}
+html[data-theme="dark"] .sm-btn-gray:hover,
+body[data-theme="dark"] .sm-btn-gray:hover,
+html[data-theme="dark"] .im-btn-gray:hover,
+body[data-theme="dark"] .im-btn-gray:hover {
+    background-color: #475569 !important;
+}
+html[data-theme="dark"] .sm-details-box,
+body[data-theme="dark"] .sm-details-box {
+    background-color: #0f172a !important;
+}

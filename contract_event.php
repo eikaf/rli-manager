@@ -502,7 +502,7 @@ document.addEventListener('DOMContentLoaded', renderRavv);
 <script src="assets/uppercase.js"></script>
 
 <script src="assets/cf_utils.js"></script>
-<script src="assets/soggetto_modal.js"></script>
+<script src="assets/soggetto_modal.js?v=11"></script>
 <script>
 const CSRF_TOKEN_CN = <?= json_encode(Security::csrfToken()) ?>;
 

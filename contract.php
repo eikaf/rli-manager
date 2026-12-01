@@ -312,6 +312,12 @@ function labelEventoPdf(string $tipo): string {
         .modal-close:hover { color: #f56565; }
         .cond-row { display: flex; align-items: center; gap: 10px; padding: 10px; border-bottom: 1px solid #edf2f7; }
         .cond-row:hover { background: #f7fafc; }
+        .cond-row-active { background: #f7fafc; }
+        .cond-hr { border: none; border-top: 1px solid #e2e8f0; }
+        .valida-ok { background: #c6f6d5; color: #22543d; }
+        .valida-err { background: #fed7d7; color: #742a2a; }
+        .valida-list { background: #f7fafc; }
+        .valida-list-warn { background: #fffaf0; }
         .cond-row input[type="checkbox"] { width: auto; margin: 0; }
         .cond-row .user-info { flex: 1; }
         .cond-row .user-name { font-weight: 600; color: #2d3748; }
@@ -737,7 +743,7 @@ function renderCondividi() {
         attive.forEach(u => {
             const perm = condEsistenti[u.id];
             const permLabel = perm === 'edit' ? '✏️ Modifica' : '👁 Sola lettura';
-            html += '<div class="cond-row" style="background:#f7fafc;">';
+            html += '<div class="cond-row cond-row-active">';
             html += '  <div class="user-info">';
             html += '    <div class="user-name">' + escapeHtml(u.cognome + ' ' + u.nome) + ' <span style="font-size:0.8em; color:#718096;">(@' + escapeHtml(u.username) + ')</span></div>';
             html += '    <div class="user-email">' + escapeHtml(u.email) + ' · <strong>' + permLabel + '</strong></div>';
@@ -745,7 +751,7 @@ function renderCondividi() {
             html += '  <button type="button" class="btn btn-red" style="padding:5px 12px; font-size:0.8em;" onclick="revocaCondivisione(' + u.id + ')">🗑 Revoca</button>';
             html += '</div>';
         });
-        html += '<hr style="margin:15px 0; border:none; border-top:1px solid #e2e8f0;">';
+        html += '<hr class="cond-hr" style="margin:15px 0;">';
     }
     
     // Sezione: utenti disponibili
@@ -876,7 +882,7 @@ function validaXml(idContratto, idEvento) {
         .then(r => r.json())
         .then(data => {
             if (!data.ok) {
-                body.innerHTML = '<div style="padding:15px;border-radius:6px;background:#fed7d7;color:#742a2a;">'
+                body.innerHTML = '<div class="valida-err" style="padding:15px;border-radius:6px;">'
                                + '❌ Errore: ' + escapeHtml(data.error || 'sconosciuto') + '</div>';
                 return;
             }
@@ -885,7 +891,7 @@ function validaXml(idContratto, idEvento) {
             const valid = data.valid;
 
             if (valid) {
-                html += '<div style="padding:15px;border-radius:6px;background:#c6f6d5;color:#22543d;margin-bottom:15px;">';
+                html += '<div class="valida-ok" style="padding:15px;border-radius:6px;margin-bottom:15px;">';
                 html += '<strong style="font-size:1.1em;">✅ XML valido</strong>';
                 html += '<div style="font-size:0.85em;margin-top:8px;">';
                 html += 'XSD: <code>' + escapeHtml(data.xsd) + '</code><br>';
@@ -894,11 +900,11 @@ function validaXml(idContratto, idEvento) {
                 html += '</div></div>';
                 html += '<p style="color:#4a5568;font-size:0.9em;">Il file è pronto per il download e per il controllo telematico AdE.</p>';
             } else {
-                html += '<div style="padding:15px;border-radius:6px;background:#fed7d7;color:#742a2a;margin-bottom:15px;">';
+                html += '<div class="valida-err" style="padding:15px;border-radius:6px;margin-bottom:15px;">';
                 html += '<strong style="font-size:1.1em;">❌ XML non valido</strong>';
                 html += '<div style="font-size:0.85em;margin-top:5px;">' + data.errors.length + ' error' + (data.errors.length === 1 ? 'e' : 'i') + '</div>';
                 html += '</div>';
-                html += '<ul style="font-family:Consolas,monospace;font-size:0.8em;line-height:1.6;padding-left:20px;background:#f7fafc;padding:15px 15px 15px 30px;border-radius:6px;">';
+                html += '<ul class="valida-list" style="font-family:Consolas,monospace;font-size:0.8em;line-height:1.6;padding:15px 15px 15px 30px;border-radius:6px;">';
                 data.errors.forEach(e => {
                     html += '<li style="margin-bottom:8px;">' + escapeHtml(e) + '</li>';
                 });
@@ -908,7 +914,7 @@ function validaXml(idContratto, idEvento) {
             if (data.warnings && data.warnings.length > 0) {
                 html += '<details style="margin-top:15px;"><summary style="cursor:pointer;color:#7b341e;font-weight:bold;padding:8px 0;">'
                      + '⚠ ' + data.warnings.length + ' warning (non bloccanti)</summary>';
-                html += '<ul style="font-family:Consolas,monospace;font-size:0.8em;line-height:1.6;padding-left:20px;background:#fffaf0;padding:15px 15px 15px 30px;border-radius:6px;margin-top:10px;">';
+                html += '<ul class="valida-list-warn" style="font-family:Consolas,monospace;font-size:0.8em;line-height:1.6;padding:15px 15px 15px 30px;border-radius:6px;margin-top:10px;">';
                 data.warnings.forEach(w => {
                     html += '<li>' + escapeHtml(w) + '</li>';
                 });
@@ -918,7 +924,7 @@ function validaXml(idContratto, idEvento) {
             body.innerHTML = html;
         })
         .catch(err => {
-            body.innerHTML = '<div style="padding:15px;border-radius:6px;background:#fed7d7;color:#742a2a;">'
+            body.innerHTML = '<div class="valida-err" style="padding:15px;border-radius:6px;">'
                            + '❌ Errore di rete: ' + escapeHtml(err.message || String(err)) + '</div>';
         });
 }

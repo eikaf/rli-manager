@@ -128,6 +128,56 @@
         .im-btn-primary:disabled { background: #a0aec0; cursor: not-allowed; }
         .im-btn-gray { background: #e2e8f0; color: #2d3748; }
         .im-btn-gray:hover { background: #cbd5e0; }
+
+        /* ===== Dark mode (html/body + !important per prevalere su qualsiasi stile) ===== */
+        html[data-theme="dark"] .immobile-modal,
+        body[data-theme="dark"] .immobile-modal {
+            background-color: #1e293b !important; color: #e2e8f0 !important;
+        }
+        html[data-theme="dark"] .im-header,
+        body[data-theme="dark"] .im-header {
+            border-bottom-color: #334155 !important;
+        }
+        html[data-theme="dark"] .im-header h3,
+        body[data-theme="dark"] .im-header h3 {
+            color: #93c5fd !important;
+        }
+        html[data-theme="dark"] .im-close,
+        body[data-theme="dark"] .im-close {
+            color: #94a3b8 !important; background: none !important;
+        }
+        html[data-theme="dark"] .im-close:hover,
+        body[data-theme="dark"] .im-close:hover {
+            color: #f87171 !important;
+        }
+        html[data-theme="dark"] .immobile-modal label,
+        body[data-theme="dark"] .immobile-modal label {
+            color: #cbd5e1 !important;
+        }
+        html[data-theme="dark"] .immobile-modal input,
+        html[data-theme="dark"] .immobile-modal select,
+        html[data-theme="dark"] .immobile-modal textarea,
+        body[data-theme="dark"] .immobile-modal input,
+        body[data-theme="dark"] .immobile-modal select,
+        body[data-theme="dark"] .immobile-modal textarea {
+            background-color: #0f172a !important; border-color: #334155 !important; color: #f1f5f9 !important;
+        }
+        html[data-theme="dark"] .immobile-modal input:focus,
+        html[data-theme="dark"] .immobile-modal select:focus,
+        html[data-theme="dark"] .immobile-modal textarea:focus,
+        body[data-theme="dark"] .immobile-modal input:focus,
+        body[data-theme="dark"] .immobile-modal select:focus,
+        body[data-theme="dark"] .immobile-modal textarea:focus {
+            border-color: #3b82f6 !important; box-shadow: 0 0 0 3px rgba(59,130,246,0.25) !important;
+        }
+        html[data-theme="dark"] .im-error,
+        body[data-theme="dark"] .im-error { background-color: rgba(239,68,68,0.15) !important; color: #fca5a5 !important; }
+        html[data-theme="dark"] .im-actions,
+        body[data-theme="dark"] .im-actions { border-top-color: #334155 !important; }
+        html[data-theme="dark"] .im-btn-gray,
+        body[data-theme="dark"] .im-btn-gray { background-color: #334155 !important; color: #f1f5f9 !important; }
+        html[data-theme="dark"] .im-btn-gray:hover,
+        body[data-theme="dark"] .im-btn-gray:hover { background-color: #475569 !important; }
     `;
 
     let currentOptions = {};

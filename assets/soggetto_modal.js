@@ -106,9 +106,9 @@
                         Soggettività IVA
                     </label>
 
-                    <details style="margin-top:10px;">
-                        <summary style="cursor:pointer; color:#4299e1; font-weight:600;">Rappresentante legale (per persone giuridiche)</summary>
-                        <div style="margin-top:10px; padding:12px; background:#f7fafc; border-radius:8px;">
+                    <details class="sm-details" style="margin-top:10px;">
+                        <summary class="sm-summary">Rappresentante legale (per persone giuridiche)</summary>
+                        <div class="sm-details-box">
                             <label>Legale rappresentante (persona fisica già censita)</label>
                             <select name="id_rappresentante" id="sm-id_rappresentante">
                                 <option value="">— Nessuno / compila manualmente —</option>
@@ -189,6 +189,76 @@
         .sm-btn-primary:disabled { background: #a0aec0; cursor: not-allowed; }
         .sm-btn-gray { background: #e2e8f0; color: #2d3748; }
         .sm-btn-gray:hover { background: #cbd5e0; }
+        .sm-summary { cursor: pointer; color: #4299e1; font-weight: 600; }
+        .sm-details-box { margin-top: 10px; padding: 12px; background: #f7fafc; border-radius: 8px; }
+
+        /* ===== Dark mode (html/body + !important per prevalere su qualsiasi stile) ===== */
+        html[data-theme="dark"] .soggetto-modal,
+        body[data-theme="dark"] .soggetto-modal {
+            background-color: #1e293b !important; color: #e2e8f0 !important;
+        }
+        html[data-theme="dark"] .sm-header,
+        body[data-theme="dark"] .sm-header {
+            border-bottom-color: #334155 !important;
+        }
+        html[data-theme="dark"] .sm-header h3,
+        body[data-theme="dark"] .sm-header h3 {
+            color: #93c5fd !important;
+        }
+        html[data-theme="dark"] .sm-close,
+        body[data-theme="dark"] .sm-close {
+            color: #94a3b8 !important; background: none !important;
+        }
+        html[data-theme="dark"] .sm-close:hover,
+        body[data-theme="dark"] .sm-close:hover {
+            color: #f87171 !important;
+        }
+        html[data-theme="dark"] .soggetto-modal label,
+        body[data-theme="dark"] .soggetto-modal label {
+            color: #cbd5e1 !important;
+        }
+        html[data-theme="dark"] .soggetto-modal input,
+        html[data-theme="dark"] .soggetto-modal select,
+        html[data-theme="dark"] .soggetto-modal textarea,
+        body[data-theme="dark"] .soggetto-modal input,
+        body[data-theme="dark"] .soggetto-modal select,
+        body[data-theme="dark"] .soggetto-modal textarea {
+            background-color: #0f172a !important; border-color: #334155 !important; color: #f1f5f9 !important;
+        }
+        html[data-theme="dark"] .soggetto-modal input:focus,
+        html[data-theme="dark"] .soggetto-modal select:focus,
+        html[data-theme="dark"] .soggetto-modal textarea:focus,
+        body[data-theme="dark"] .soggetto-modal input:focus,
+        body[data-theme="dark"] .soggetto-modal select:focus,
+        body[data-theme="dark"] .soggetto-modal textarea:focus {
+            border-color: #3b82f6 !important; box-shadow: 0 0 0 3px rgba(59,130,246,0.25) !important;
+        }
+        html[data-theme="dark"] .sm-hint,
+        body[data-theme="dark"] .sm-hint { color: #94a3b8 !important; }
+        html[data-theme="dark"] .sm-details-box,
+        body[data-theme="dark"] .sm-details-box { background-color: #0f172a !important; }
+        html[data-theme="dark"] .sm-summary,
+        body[data-theme="dark"] .sm-summary { color: #60a5fa !important; }
+        html[data-theme="dark"] .sm-error,
+        body[data-theme="dark"] .sm-error { background-color: rgba(239,68,68,0.15) !important; color: #fca5a5 !important; }
+        html[data-theme="dark"] .sm-actions,
+        body[data-theme="dark"] .sm-actions { border-top-color: #334155 !important; }
+        html[data-theme="dark"] .sm-btn-gray,
+        body[data-theme="dark"] .sm-btn-gray { background-color: #334155 !important; color: #f1f5f9 !important; }
+        html[data-theme="dark"] .sm-btn-gray:hover,
+        body[data-theme="dark"] .sm-btn-gray:hover { background-color: #475569 !important; }
+        html[data-theme="dark"] .cf-feedback.ok,
+        body[data-theme="dark"] .cf-feedback.ok { background-color: rgba(72,187,120,0.15) !important; color: #86efac !important; }
+        html[data-theme="dark"] .cf-feedback.warn,
+        body[data-theme="dark"] .cf-feedback.warn { background-color: rgba(237,137,54,0.15) !important; color: #fdba74 !important; }
+        html[data-theme="dark"] .cf-feedback.err,
+        body[data-theme="dark"] .cf-feedback.err { background-color: rgba(239,68,68,0.15) !important; color: #fca5a5 !important; }
+        html[data-theme="dark"] .cf-warning,
+        body[data-theme="dark"] .cf-warning { background-color: rgba(237,137,54,0.15) !important; }
+        html[data-theme="dark"] .cf-error,
+        body[data-theme="dark"] .cf-error { background-color: rgba(239,68,68,0.15) !important; }
+        html[data-theme="dark"] .auto-filled,
+        body[data-theme="dark"] .auto-filled { background-color: rgba(72,187,120,0.15) !important; }
 
         /* Classi CF (usate da cf_utils.js) */
         .cf-feedback { padding: 8px 12px; border-radius: 6px; font-size: 0.85em; margin-top: -6px; margin-bottom: 12px; display: none; }
