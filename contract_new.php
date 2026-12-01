@@ -510,9 +510,9 @@ $pageTitle = $editMode ? 'Modifica Contratto #' . $contrattoEdit['id'] : 'Nuovo 
                         Dimensione massima: <strong>5 MB</strong>.
                     </p>
                     <input type="file" name="allegato_pdf" id="allegato_pdf" accept="application/pdf,.pdf" class="file-input"
-                           style="width:100%; padding:10px; border:1px solid #cbd5e0; border-radius:6px; background:#fff; margin:0;">
+                           style="width:100%; padding:10px; border:1px solid #cbd5e0; border-radius:6px; margin:0;">
 
-                    <div class="checkbox-row checkbox-row-light" style="margin-top:12px; background:#fff; padding:8px 12px; border-radius:6px; border:1px dashed #4299e1;">
+                    <div class="checkbox-row checkbox-row-light" style="margin-top:12px; padding:8px 12px;">
                         <input type="checkbox" name="converti_pdfa_auto" id="converti_pdfa_auto" value="1" checked>
                         <label for="converti_pdfa_auto" style="font-weight:600; color:#2c5282; cursor:pointer;">
                             🔄 Converti automaticamente in PDF/A se necessario
@@ -593,9 +593,9 @@ $pageTitle = $editMode ? 'Modifica Contratto #' . $contrattoEdit['id'] : 'Nuovo 
                     </div>
                 </div>
 
-                <div class="info-box" style="background:#f0f9ff; border-left-color:#4299e1;">
-                    <h4 style="margin:0 0 10px 0; border:none; padding:0; color:#2b6cb0;">📅 Data invio telematico (prevista)</h4>
-                    <p style="font-size:0.85em; color:#2c5282; margin:0 0 10px 0;">
+                <div class="telematico-box">
+                    <h4 class="telematico-title">📅 Data invio telematico (prevista)</h4>
+                    <p class="telematico-desc">
                         Data in cui prevedi di trasmettere questo adempimento all'Agenzia delle Entrate.
                         <strong>Determina i giorni di ritardo e quindi sanzioni e interessi del ravvedimento operoso.</strong>
                     </p>
@@ -1490,7 +1490,7 @@ function renderLocatoriConfig() {
     const currentRadio = document.querySelector('input[name="richiedente_id"]:checked');
     const currentRichiedente = currentRadio ? currentRadio.value : null;
 
-    let html = '<h4>Locatori selezionati</h4><table style="width:100%; border-collapse:collapse; font-size:0.9em;"><thead><tr style="background:#f7fafc;">';
+    let html = '<h4>Locatori selezionati</h4><table style="width:100%; border-collapse:collapse; font-size:0.9em;"><thead><tr class="table-head-light">';
     html += '<th style="padding:8px; text-align:left;">Locatore</th><th style="padding:8px; text-align:left;">Richiedente / Firmatario</th></tr></thead><tbody>';
     checked.forEach(function(cb, idx) {
         const id = cb.value, nome = cb.dataset.nome;
@@ -1749,7 +1749,7 @@ function renderRiepilogo() {
         '</div></div>' +
         '<h4>Immobili</h4><ul style="margin:0 0 0 20px;">' + immobili.map(function(i) { return '<li>' + i.nome + ' (' + (i.ip === 'I' ? 'Intero' : 'Porzione') + ', tipo ' + i.tipologia + ')</li>'; }).join('') + '</ul>';
     if (canoniRows.length > 0) {
-        html += '<h4>Canoni variabili</h4><table style="width:100%; border-collapse:collapse;"><thead><tr style="background:#f7fafc;"><th style="padding:6px;">Annualità</th><th style="padding:6px;">Anno</th><th style="padding:6px;">Canone</th></tr></thead><tbody>' +
+        html += '<h4>Canoni variabili</h4><table style="width:100%; border-collapse:collapse;"><thead><tr class="table-head-light"><th style="padding:6px;">Annualità</th><th style="padding:6px;">Anno</th><th style="padding:6px;">Canone</th></tr></thead><tbody>' +
             canoniRows.map(function(c, i) { return '<tr><td style="padding:6px;">' + (i+2) + '°</td><td style="padding:6px;">' + c.anno + '</td><td style="padding:6px;">' + parseFloat(c.importo).toFixed(2).replace('.', ',') + '</td></tr>'; }).join('') + '</tbody></table>';
     }
     container.innerHTML = html;
